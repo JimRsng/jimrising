@@ -21,11 +21,12 @@
   },
   "bugs": "https://github.com/JimRsng/jimrising/issues",
   "scripts": {
-    "build": "nuxt build",
+    "build": "node --run generate:navbars && nuxt build",
     "dev": "nuxt dev --port=5173 --public",
     "generate": "nuxt generate",
     "preview": "wrangler dev",
     "postinstall": "nuxt prepare",
+    "generate:navbars": "node scripts/generate-navbars.ts",
     "analyze": "nuxt analyze",
     "lint": "node --run lint:eslint && node --run lint:stylelint",
     "lint:fix": "node --run lint:eslint --fix && node --run lint:stylelint --fix",
