@@ -60,12 +60,12 @@ export const getNavbar = (app: NavbarApp) => {
             defaultOpen: true,
             children: [
               {
-                label: "2025",
-                to: `${appLinks.tracker}/season/2025/soloboom`
-              },
-              {
                 label: "2026",
                 to: `${appLinks.tracker}/season/2026/soloboom`
+              },
+              {
+                label: "2025",
+                to: `${appLinks.tracker}/season/2025/soloboom`
               }
             ]
           },
